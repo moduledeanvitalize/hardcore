@@ -1,0 +1,79 @@
+Start testing: Jun 14 19:24 RTZ 2 (зима)
+----------------------------------------------------------
+1/3 Testing: BitArrayTest
+1/3 Test: BitArrayTest
+Command: "C:/Users/maksim/Documents/hardcore/bloom_filter/build/test_bit_array.exe"
+Directory: C:/Users/maksim/Documents/hardcore/bloom_filter/build
+"BitArrayTest" start time: Jun 14 19:24 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+=== BitArray Tests ===
+  [PASS] test_size_rounded_up
+  [PASS] test_initially_zero
+  [PASS] test_set_and_test
+  [PASS] test_clear
+  [PASS] test_reset_all
+  [PASS] test_count_set_bits
+  [PASS] test_out_of_range_throws
+  [PASS] test_word_boundary
+
+Р РµР·СѓР»СЊС‚Р°С‚: 8 passed, 0 failed.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayTest" end time: Jun 14 19:24 RTZ 2 (зима)
+"BitArrayTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/3 Testing: BloomFilterTest
+2/3 Test: BloomFilterTest
+Command: "C:/Users/maksim/Documents/hardcore/bloom_filter/build/test_bloom_filter.exe"
+Directory: C:/Users/maksim/Documents/hardcore/bloom_filter/build
+"BloomFilterTest" start time: Jun 14 19:24 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+=== BloomFilter Tests ===
+  [PASS] test_no_false_negatives
+    FP rate: 0.00989 (allowed: 0.03)
+  [PASS] test_false_positive_rate
+    FP С‚РµРѕСЂ. РїСЂРё n=1000: 0.00996515
+  [PASS] test_parameters
+  [PASS] test_empty_filter
+  [PASS] test_invalid_args
+  [PASS] test_eps_affects_size
+
+Р РµР·СѓР»СЊС‚Р°С‚: 6 passed, 0 failed.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"BloomFilterTest" end time: Jun 14 19:24 RTZ 2 (зима)
+"BloomFilterTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/3 Testing: CountingBloomTest
+3/3 Test: CountingBloomTest
+Command: "C:/Users/maksim/Documents/hardcore/bloom_filter/build/test_counting_bloom.exe"
+Directory: C:/Users/maksim/Documents/hardcore/bloom_filter/build
+"CountingBloomTest" start time: Jun 14 19:24 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+=== CountingBloomFilter Tests ===
+  [PASS] test_add_contains
+  [PASS] test_remove
+  [PASS] test_remove_nonexistent_safe
+  [PASS] test_add_remove_multiple_times
+    Р¤Р°РЅС‚РѕРјРѕРІ РїРѕСЃР»Рµ СѓРґР°Р»РµРЅРёСЏ: 0 / 500
+  [PASS] test_fp_rate_after_removes
+
+Р РµР·СѓР»СЊС‚Р°С‚: 5 passed, 0 failed.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CountingBloomTest" end time: Jun 14 19:24 RTZ 2 (зима)
+"CountingBloomTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jun 14 19:24 RTZ 2 (зима)

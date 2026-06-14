@@ -1,0 +1,4 @@
+BitArrayTest 1 0.0100135
+BloomFilterTest 1 0.0152746
+CountingBloomTest 1 0.0084307
+---
